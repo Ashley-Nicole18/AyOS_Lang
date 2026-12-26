@@ -1,0 +1,28 @@
+
+# Build artifacts
+/build/
+/os_sim
+*.o
+*.out
+*.exe
+*.gch
+
+# Debugging and profiling artifacts
+*.core
+core
+vgcore.*
+gmon.out
+
+# Editor temporary files
+*.swp
+*.swo
+*~
+
+# IDE configuration
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
