@@ -10,8 +10,8 @@ processes and allocates computer resources.
 | Member | Role |
 |--------|------|
 | Ashley Nicole Gellado | Team Leader / Developer |
-| Member 2 | Developer |
-| Member 3 | Developer |
+| Mary Shifra Mindy Lopez | Developer |
+| Atheena Ashley Pineda | Developer |
 
 ## Module Ownership
 
